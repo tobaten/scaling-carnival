@@ -1,0 +1,12 @@
+{
+  "format": "evm-equivalence-v1",
+  "target": "leanpcs-gf128-mulfield-coset8-evm",
+  "bytecode": "0x",
+  "source": "// SPDX-License-Identifier: MIT\n// TODO: paste optimized Yul or Solidity source here\n// Starting from Reference.sol in baselines/\n",
+  "compiler": {
+    "language": "Solidity",
+    "optimize": true,
+    "optimize_runs": 200,
+    "via_ir": false
+  }
+}
